@@ -1,0 +1,47 @@
+# SafeSight – Escalation & Deep Analysis Configuration (Layers 4–5)
+
+escalation:
+  clip_buffer:
+    pre_event_seconds: 10          # ring buffer held in edge RAM per camera
+    post_event_seconds: 10
+    container: "mp4"
+    target_bitrate_kbps: 1200
+  queue:
+    transport: "kafka"
+    topic: "events.candidate"
+    priority_field: "severity_hint"
+    max_inflight_per_node: 4       # back-pressure: edge defers new escalations beyond this
+    on_overload: "degrade"         # degrade = lower sample fps on low-risk rooms first
+
+deep_analysis:
+  pose_estimation:
+    model: "RTMPose-m (MediaPipe Pose fallback)"
+    runs_on: "site GPU server"
+    output: "17-keypoint skeleton per track"
+  action_recognition:
+    model: "LSTM temporal classifier over engineered pose/velocity features"
+    window_seconds: 6
+    classes: ["fall", "lying_still", "struggle", "normal_activity"]
+  trajectory_analysis:
+    method: "ByteTrack track history, velocity + dwell features"
+  vlm_reasoning:
+    model: "Moondream2 (1.8B, SigLIP+Phi-1.5), on-prem; SmolVLM as smaller fallback"
+    trigger: "only for candidate events with model confidence in 0.45–0.80 band"
+    purpose: "natural-language event summary + uncertainty statement"
+  decision:
+    alert_threshold: 0.70          # combined score -> alert
+    suppress_threshold: 0.35       # below -> log only, no alert
+    between: "alert with LOW confidence flag + Moondream2 VLM explanation"
+
+severity_matrix:
+  fall:                {confirmed: critical, unconfirmed: high}
+  prolonged_stillness: {confirmed: high,     unconfirmed: medium}
+  conflict:            {confirmed: critical, unconfirmed: high}
+  physical_conflict:   {confirmed: critical, unconfirmed: high}
+  off_hours_presence:  {default: high}
+  overcrowding:        {default: medium}
+
+latency_targets_seconds:
+  occupancy_offhours_overcrowding: 15
+  fall_conflict_stillness: 30
+  reports_analytics: "async (minutes–hours)"

@@ -1,0 +1,541 @@
+{
+  "epfl_rlc": {
+    "source": "EPFL-RLC Multi-Camera Pedestrian Dataset (EPFL-RLC_dataset/, mv_examples/positive.json ground truth)",
+    "scenario1_normal": {
+      "frame_id": "100352",
+      "image_size": [
+        480,
+        270
+      ],
+      "people": [
+        {
+          "num_position": 1523,
+          "views": {
+            "cam0": {
+              "bbox_xywh": [
+                349,
+                93,
+                37,
+                75
+              ],
+              "aspect_ratio": 0.493
+            },
+            "cam2": {
+              "bbox_xywh": [
+                234,
+                31,
+                34,
+                106
+              ],
+              "aspect_ratio": 0.321
+            }
+          }
+        },
+        {
+          "num_position": 1300,
+          "views": {
+            "cam0": {
+              "bbox_xywh": [
+                314,
+                94,
+                31,
+                71
+              ],
+              "aspect_ratio": 0.437
+            },
+            "cam2": {
+              "bbox_xywh": [
+                206,
+                30,
+                31,
+                91
+              ],
+              "aspect_ratio": 0.341
+            }
+          }
+        }
+      ],
+      "images": {
+        "cam0": "demo/data/epfl_rlc/scenario1_normal/RLCAFTCONF-C0_100352.jpeg",
+        "cam2": "demo/data/epfl_rlc/scenario1_normal/RLCAFTCONF-C2_100352.jpeg"
+      }
+    },
+    "scenario2_offhours": {
+      "frame_id": "100445",
+      "image_size": [
+        480,
+        270
+      ],
+      "people": [
+        {
+          "num_position": 1300,
+          "views": {
+            "cam0": {
+              "bbox_xywh": [
+                314,
+                94,
+                31,
+                71
+              ],
+              "aspect_ratio": 0.437
+            },
+            "cam1": {
+              "bbox_xywh": [
+                245,
+                47,
+                54,
+                153
+              ],
+              "aspect_ratio": 0.353
+            }
+          }
+        }
+      ],
+      "images": {
+        "cam0": "demo/data/epfl_rlc/scenario2_offhours/RLCAFTCONF-C0_100445.jpeg",
+        "cam1": "demo/data/epfl_rlc/scenario2_offhours/RLCAFTCONF-C1_100445.jpeg"
+      }
+    },
+    "scenario2_overcrowding": {
+      "frame_id": "101984",
+      "image_size": [
+        480,
+        270
+      ],
+      "people": [
+        {
+          "num_position": 1527,
+          "views": {
+            "cam0": {
+              "bbox_xywh": [
+                364,
+                92,
+                44,
+                86
+              ],
+              "aspect_ratio": 0.512
+            },
+            "cam1": {
+              "bbox_xywh": [
+                123,
+                48,
+                60,
+                131
+              ],
+              "aspect_ratio": 0.458
+            }
+          }
+        },
+        {
+          "num_position": 1307,
+          "views": {
+            "cam0": {
+              "bbox_xywh": [
+                335,
+                93,
+                39,
+                87
+              ],
+              "aspect_ratio": 0.448
+            },
+            "cam1": {
+              "bbox_xywh": [
+                180,
+                47,
+                42,
+                116
+              ],
+              "aspect_ratio": 0.362
+            }
+          }
+        },
+        {
+          "num_position": 1459,
+          "views": {
+            "cam0": {
+              "bbox_xywh": [
+                318,
+                94,
+                29,
+                60
+              ],
+              "aspect_ratio": 0.483
+            },
+            "cam1": {
+              "bbox_xywh": [
+                287,
+                50,
+                132,
+                219
+              ],
+              "aspect_ratio": 0.603
+            }
+          }
+        },
+        {
+          "num_position": 974,
+          "views": {
+            "cam0": {
+              "bbox_xywh": [
+                281,
+                94,
+                31,
+                82
+              ],
+              "aspect_ratio": 0.378
+            },
+            "cam1": {
+              "bbox_xywh": [
+                260,
+                46,
+                44,
+                109
+              ],
+              "aspect_ratio": 0.404
+            }
+          }
+        }
+      ],
+      "images": {
+        "cam0": "demo/data/epfl_rlc/scenario2_overcrowding/RLCAFTCONF-C0_101984.jpeg",
+        "cam1": "demo/data/epfl_rlc/scenario2_overcrowding/RLCAFTCONF-C1_101984.jpeg"
+      }
+    }
+  },
+  "ur_fall": {
+    "source": "UR Fall Detection Dataset v1 (Roboflow esanss2/ur-fall-detection-dataset-sz1fh, YOLOv8 export). Sequence fall-01-cam0-rgb, frames 1-160, sampled every 7th frame (dt=7/30s, ~4 fps).",
+    "classes": [
+      "fall",
+      "person"
+    ],
+    "image_size": [
+      640,
+      480
+    ],
+    "dt_seconds": 0.23333333333333334,
+    "sequence": [
+      {
+        "frame": 1,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-001_png.rf.e20483a6cd5934d81cf49012b5689b44.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          380.3,
+          98.1,
+          93.7,
+          229.6
+        ],
+        "aspect_ratio": 0.408,
+        "motion_energy_vs_prev": null
+      },
+      {
+        "frame": 8,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-008_png.rf.dba522e0aef779083e96144f425970f2.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          362.9,
+          95.7,
+          121.4,
+          227.1
+        ],
+        "aspect_ratio": 0.535,
+        "motion_energy_vs_prev": 0.0093
+      },
+      {
+        "frame": 15,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-015_png.rf.2487192956bfa3a0bf66bee0c5e37eff.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          359.3,
+          102.1,
+          119.3,
+          232.1
+        ],
+        "aspect_ratio": 0.514,
+        "motion_energy_vs_prev": 0.0085
+      },
+      {
+        "frame": 22,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-022_png.rf.bbb027066e85db7734afe8c8a6e3a521.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          357.1,
+          85.0,
+          127.9,
+          248.6
+        ],
+        "aspect_ratio": 0.514,
+        "motion_energy_vs_prev": 0.0087
+      },
+      {
+        "frame": 29,
+        "split": "valid",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-029_png.rf.a8bee85955ac7e789776318318252da6.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          369.3,
+          87.9,
+          103.6,
+          243.6
+        ],
+        "aspect_ratio": 0.425,
+        "motion_energy_vs_prev": 0.0092
+      },
+      {
+        "frame": 36,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-036_png.rf.edbca98ac6e61ad76e8d594e077e6662.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          381.8,
+          93.3,
+          87.5,
+          244.0
+        ],
+        "aspect_ratio": 0.359,
+        "motion_energy_vs_prev": 0.0094
+      },
+      {
+        "frame": 43,
+        "split": "valid",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-043_png.rf.35b38da7fc2148adf616f5312886954b.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          347.1,
+          93.6,
+          134.3,
+          246.4
+        ],
+        "aspect_ratio": 0.545,
+        "motion_energy_vs_prev": 0.0111
+      },
+      {
+        "frame": 50,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-050_png.rf.eacc954a6171f049e2e75470d82e9fb2.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          355.4,
+          92.4,
+          103.3,
+          252.9
+        ],
+        "aspect_ratio": 0.409,
+        "motion_energy_vs_prev": 0.0134
+      },
+      {
+        "frame": 57,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-057_png.rf.edd998b9091640dbd92bf689715ee55b.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          338.7,
+          90.2,
+          111.1,
+          256.3
+        ],
+        "aspect_ratio": 0.433,
+        "motion_energy_vs_prev": 0.0129
+      },
+      {
+        "frame": 64,
+        "split": "test",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-064_png.rf.34db1f6664da9d6db8f030a1912ef2b4.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          341.4,
+          86.7,
+          99.6,
+          265.9
+        ],
+        "aspect_ratio": 0.375,
+        "motion_energy_vs_prev": 0.0128
+      },
+      {
+        "frame": 71,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-071_png.rf.66f1ac46586f2f66a648488c51771e36.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          328.6,
+          77.9,
+          110.0,
+          279.3
+        ],
+        "aspect_ratio": 0.394,
+        "motion_energy_vs_prev": 0.0138
+      },
+      {
+        "frame": 78,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-078_png.rf.3e81becda59e0930f78e33387a67e2b1.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          313.3,
+          75.8,
+          109.7,
+          286.7
+        ],
+        "aspect_ratio": 0.383,
+        "motion_energy_vs_prev": 0.0159
+      },
+      {
+        "frame": 85,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-085_png.rf.058e73b0f68665d2b3c3c4511f1b94ac.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          275.7,
+          74.3,
+          141.4,
+          295.7
+        ],
+        "aspect_ratio": 0.478,
+        "motion_energy_vs_prev": 0.0196
+      },
+      {
+        "frame": 92,
+        "split": "valid",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-092_png.rf.82a4a682d69c2db697cf2a0af1822f27.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          237.9,
+          96.6,
+          143.0,
+          295.8
+        ],
+        "aspect_ratio": 0.483,
+        "motion_energy_vs_prev": 0.0246
+      },
+      {
+        "frame": 99,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-099_png.rf.b20806edb9ee356edd13b06d9a461372.jpg",
+        "class": "person",
+        "bbox_xywh": [
+          231.0,
+          166.8,
+          145.0,
+          237.5
+        ],
+        "aspect_ratio": 0.611,
+        "motion_energy_vs_prev": 0.0312
+      },
+      {
+        "frame": 106,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-106_png.rf.dbf5add9aac164a7160c8b809bf85c11.jpg",
+        "class": "fall",
+        "bbox_xywh": [
+          190.5,
+          252.7,
+          187.9,
+          223.6
+        ],
+        "aspect_ratio": 0.84,
+        "motion_energy_vs_prev": 0.0334
+      },
+      {
+        "frame": 113,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-113_png.rf.ade2c52401c60050993ebc94befc554c.jpg",
+        "class": "fall",
+        "bbox_xywh": [
+          129.1,
+          341.4,
+          249.1,
+          138.6
+        ],
+        "aspect_ratio": 1.797,
+        "motion_energy_vs_prev": 0.0526
+      },
+      {
+        "frame": 120,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-120_png.rf.4cc56d5fd8146c004f009e0b38999f1d.jpg",
+        "class": "fall",
+        "bbox_xywh": [
+          190.4,
+          270.2,
+          200.9,
+          205.6
+        ],
+        "aspect_ratio": 0.977,
+        "motion_energy_vs_prev": 0.0249
+      },
+      {
+        "frame": 127,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-127_png.rf.443c3d75d4ab208063d3b8f3165b3554.jpg",
+        "class": "fall",
+        "bbox_xywh": [
+          181.8,
+          355.7,
+          239.5,
+          124.3
+        ],
+        "aspect_ratio": 1.928,
+        "motion_energy_vs_prev": 0.0246
+      },
+      {
+        "frame": 134,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-134_png.rf.3bebfe353629ae74ee1ee8f823273e98.jpg",
+        "class": "fall",
+        "bbox_xywh": [
+          224.8,
+          368.3,
+          201.9,
+          111.7
+        ],
+        "aspect_ratio": 1.808,
+        "motion_energy_vs_prev": 0.017
+      },
+      {
+        "frame": 141,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-141_png.rf.12af0f53161f66ee6723bec386fadf93.jpg",
+        "class": "fall",
+        "bbox_xywh": [
+          223.8,
+          368.1,
+          193.8,
+          111.9
+        ],
+        "aspect_ratio": 1.733,
+        "motion_energy_vs_prev": 0.012
+      },
+      {
+        "frame": 148,
+        "split": "train",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-148_png.rf.0825f2d9e1f2b02efeb60437bf21f38d.jpg",
+        "class": "fall",
+        "bbox_xywh": [
+          217.4,
+          378.7,
+          189.8,
+          101.3
+        ],
+        "aspect_ratio": 1.873,
+        "motion_energy_vs_prev": 0.013
+      },
+      {
+        "frame": 155,
+        "split": "valid",
+        "image": "demo/data/ur_fall/fall-01-cam0/fall-01-cam0-rgb-155_png.rf.18c10e55d8b87aca1b68ab74d7ae5353.jpg",
+        "class": "fall",
+        "bbox_xywh": [
+          217.5,
+          377.4,
+          188.5,
+          102.6
+        ],
+        "aspect_ratio": 1.837,
+        "motion_energy_vs_prev": 0.012
+      }
+    ]
+  }
+}

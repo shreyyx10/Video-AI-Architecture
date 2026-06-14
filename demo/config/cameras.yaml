@@ -1,0 +1,79 @@
+# SafeSight – Camera & Site Registry
+# In production this is served from PostgreSQL (camera_registry table) and cached in Redis.
+# Edge nodes pull their assigned camera list at startup and on config-change events.
+
+sites:
+  - site_id: "SYD-RC-01"
+    name: "Riverside Residential Care – Sydney"
+    timezone: "Australia/Sydney"
+    edge_nodes:
+      - node_id: "edge-syd-01"
+        hardware: "NVIDIA A2 16GB, 8 vCPU, 32GB RAM"
+        max_cameras: 48          # sizing assumption: YOLO26n INT8, 720p @ 4 fps, batch=16
+        assigned_cameras: ["CAM-101", "CAM-101B", "CAM-102", "CAM-102B", "CAM-204A", "CAM-204B", "CAM-310"]
+
+rooms:
+  - room_id: "ROOM-101"
+    name: "Common Room A"
+    type: "common_area"
+    occupancy_limit: 8
+    off_hours: null               # common area: no off-hours restriction
+    cameras: ["CAM-101", "CAM-101B"]   # two overlapping views, EPFL-RLC cam0/cam2
+
+  - room_id: "ROOM-102"
+    name: "Activity Room B"
+    type: "activity_room"
+    occupancy_limit: 3
+    off_hours: { start: "21:00", end: "06:30" }
+    cameras: ["CAM-102", "CAM-102B"]   # two overlapping views, EPFL-RLC cam0/cam1
+
+  - room_id: "ROOM-204"
+    name: "Resident Wing Corridor 2"
+    type: "corridor"
+    occupancy_limit: 6
+    off_hours: { start: "22:00", end: "06:00" }
+    cameras: ["CAM-204A", "CAM-204B"]   # overlapping coverage -> alert dedup required
+
+  - room_id: "ROOM-310"
+    name: "Quiet Room 3"
+    type: "behavioral_health_room"
+    occupancy_limit: 2
+    off_hours: { start: "20:00", end: "07:00" }
+    cameras: ["CAM-310"]
+
+cameras:
+  - camera_id: "CAM-101"
+    room_id: "ROOM-101"
+    rtsp_url: "rtsp://10.20.1.101/stream1"   # simulated in demo
+    resolution: "1280x720"
+    sample_fps: 4
+  - camera_id: "CAM-101B"
+    room_id: "ROOM-101"
+    rtsp_url: "rtsp://10.20.1.111/stream1"   # simulated in demo
+    resolution: "1280x720"
+    sample_fps: 4
+  - camera_id: "CAM-102"
+    room_id: "ROOM-102"
+    rtsp_url: "rtsp://10.20.1.102/stream1"
+    resolution: "1280x720"
+    sample_fps: 4
+  - camera_id: "CAM-102B"
+    room_id: "ROOM-102"
+    rtsp_url: "rtsp://10.20.1.112/stream1"
+    resolution: "1280x720"
+    sample_fps: 4
+  - camera_id: "CAM-204A"
+    room_id: "ROOM-204"
+    rtsp_url: "rtsp://10.20.1.204/stream1"
+    resolution: "1280x720"
+    sample_fps: 4
+  - camera_id: "CAM-204B"
+    room_id: "ROOM-204"
+    rtsp_url: "rtsp://10.20.1.205/stream1"
+    resolution: "1280x720"
+    sample_fps: 4
+  - camera_id: "CAM-310"
+    room_id: "ROOM-310"
+    rtsp_url: "rtsp://10.20.1.310/stream1"
+    resolution: "1280x720"
+    sample_fps: 4

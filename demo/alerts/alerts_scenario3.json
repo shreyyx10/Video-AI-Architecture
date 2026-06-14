@@ -1,0 +1,50 @@
+[
+  {
+    "alert_id": "ALR-110B8E17",
+    "room_id": "ROOM-310",
+    "camera_ids": [
+      "CAM-310"
+    ],
+    "timestamp": "2026-06-12T10:30:03.733300+10:00",
+    "event_type": "fall",
+    "severity": "critical",
+    "description": "A single person walks across the room, drops rapidly to the floor near the bed, and remains lying without movement. Consistent with an unassisted fall. No staff visible in frame.",
+    "trigger_reason": "Edge heuristic (L4): Track 7: bbox aspect ratio flipped 0.84\u21921.80 with downward centroid velocity 198px/s (threshold 180px/s) \u2192 Deep analysis (L5): action='fall' conf=0.87, combined=0.86",
+    "evidence_clip": "s3://safesight-evidence/CAM-310/1781224203_pre10_post10.mp4",
+    "evidence_frame": "s3://safesight-evidence/CAM-310/1781224203_pre10_post10_keyframe.jpg",
+    "confidence": 0.86,
+    "uncertainty_note": "Deep-analysis outputs are SIMULATED in this demo. Production: pose+LSTM+Moondream2 VLM ensemble; occlusion and unusual furniture layouts are known failure modes.",
+    "recommended_action": "Dispatch staff to room immediately; check resident; log incident per facility protocol.",
+    "analysis_path": [
+      "L2 person detection",
+      "L4 escalation heuristic",
+      "L5 pose+LSTM+trajectory (+Moondream2 VLM)",
+      "L6 alert engine"
+    ],
+    "deduplicated_cameras": 1
+  },
+  {
+    "alert_id": "ALR-1139783C",
+    "room_id": "ROOM-310",
+    "camera_ids": [
+      "CAM-310"
+    ],
+    "timestamp": "2026-06-12T10:32:04.600000+10:00",
+    "event_type": "prolonged_stillness",
+    "severity": "high",
+    "description": "The person remains motionless on the floor in the same position. Stillness follows a fall event in the same room within the merge window.",
+    "trigger_reason": "Edge heuristic (L4): Person present with motion energy 0.008 < 0.02 for 120s (threshold 120s) \u2192 Deep analysis (L5): action='lying_still' conf=0.81, combined=0.83",
+    "evidence_clip": "s3://safesight-evidence/CAM-310/1781224324_pre10_post10.mp4",
+    "evidence_frame": "s3://safesight-evidence/CAM-310/1781224324_pre10_post10_keyframe.jpg",
+    "confidence": 0.83,
+    "uncertainty_note": "Deep-analysis outputs are SIMULATED in this demo. Production: pose+LSTM+Moondream2 VLM ensemble; occlusion and unusual furniture layouts are known failure modes.",
+    "recommended_action": "Dispatch staff to room immediately; verify responsiveness.",
+    "analysis_path": [
+      "L2 person detection",
+      "L4 escalation heuristic",
+      "L5 pose+LSTM+trajectory (+Moondream2 VLM)",
+      "L6 alert engine"
+    ],
+    "deduplicated_cameras": 1
+  }
+]

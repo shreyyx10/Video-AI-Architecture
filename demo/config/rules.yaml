@@ -1,0 +1,45 @@
+# SafeSight – Rule Engine Configuration (Layer 3)
+# Rules are evaluated on the edge against lightweight detection output only.
+# All thresholds are per-room-overridable; values below are platform defaults.
+
+occupancy:
+  empty_room_skip: true            # if occupancy == 0, suppress all deeper analysis
+  overcrowding:
+    enabled: true
+    threshold_source: "room.occupancy_limit"
+    sustain_seconds: 10            # must persist to avoid flicker false positives
+    severity: "medium"
+
+off_hours_presence:
+  enabled: true
+  schedule_source: "room.off_hours"
+  min_confidence: 0.55             # person-detection confidence floor
+  sustain_seconds: 5
+  severity: "high"
+
+stillness:
+  enabled: true
+  motion_threshold: 0.02           # normalized frame-diff energy
+  min_duration_seconds: 120        # demo value; production default 300
+  requires_person_present: true
+  escalate: true                   # stillness is a candidate event, not a direct alert
+
+fall_candidate:
+  enabled: true
+  aspect_ratio_flip: 1.3           # w/h ratio after transition (standing ~0.4, lying ~2.0)
+  vertical_velocity_px_s: 180      # downward centroid velocity threshold @720p
+  post_transition_low_motion_s: 3
+  escalate: true
+
+conflict_candidate:
+  enabled: true
+  min_tracks: 2
+  proximity_px: 120
+  motion_energy_threshold: 0.15
+  sustain_seconds: 4
+  escalate: true
+
+alerting:
+  dedup_window_seconds: 300        # same room + same event type collapses into one alert
+  multi_camera_merge: true         # merge candidate events from cameras of the same room
+  max_alerts_per_room_per_hour: 6  # reviewer-workload guard; overflow merges into digest

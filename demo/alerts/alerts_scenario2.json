@@ -1,0 +1,50 @@
+[
+  {
+    "alert_id": "ALR-12AF6BC5",
+    "room_id": "ROOM-204",
+    "camera_ids": [
+      "CAM-204A",
+      "CAM-204B"
+    ],
+    "timestamp": "2026-06-12T02:15:05+10:00",
+    "event_type": "off_hours_presence",
+    "severity": "high",
+    "description": "1 person(s) detected in Resident Wing Corridor 2 during configured off-hours window (22:00\u201306:00)",
+    "trigger_reason": "Rule engine (Layer 3): 1 person(s) detected in Resident Wing Corridor 2 during configured off-hours window (22:00\u201306:00)",
+    "evidence_clip": "s3://safesight-evidence/CAM-204A/1781194505_rule.mp4",
+    "evidence_frame": "s3://safesight-evidence/CAM-204A/1781194505.jpg",
+    "confidence": 0.93,
+    "uncertainty_note": "Detection-count based; possible miscount under heavy occlusion. Verify on evidence frame.",
+    "recommended_action": "Verify identity on dashboard feed; dispatch staff if person is unexpected.",
+    "analysis_path": [
+      "L2 person detection",
+      "L3 rule engine",
+      "L6 alert engine"
+    ],
+    "deduplicated_cameras": 2
+  },
+  {
+    "alert_id": "ALR-3B797118",
+    "room_id": "ROOM-102",
+    "camera_ids": [
+      "CAM-102",
+      "CAM-102B"
+    ],
+    "timestamp": "2026-06-12T15:00:10+10:00",
+    "event_type": "overcrowding",
+    "severity": "medium",
+    "description": "Occupancy 4 exceeds configured limit 3 for Activity Room B (sustained > 10s)",
+    "trigger_reason": "Rule engine (Layer 3): Occupancy 4 exceeds configured limit 3 for Activity Room B (sustained > 10s)",
+    "evidence_clip": "s3://safesight-evidence/CAM-102/1781240410_rule.mp4",
+    "evidence_frame": "s3://safesight-evidence/CAM-102/1781240410.jpg",
+    "confidence": 0.93,
+    "uncertainty_note": "Detection-count based; possible miscount under heavy occlusion. Verify on evidence frame.",
+    "recommended_action": "Review room feed; redirect occupants per facility capacity policy.",
+    "analysis_path": [
+      "L2 person detection",
+      "L3 rule engine",
+      "L6 alert engine"
+    ],
+    "deduplicated_cameras": 2
+  }
+]

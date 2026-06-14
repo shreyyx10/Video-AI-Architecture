@@ -1,0 +1,22 @@
+# SafeSight – demo dependencies (minimal: the demo replays detection streams
+# through the real rule/escalation/alert layers; no GPU required)
+pyyaml>=6.0
+
+# Only needed to REGENERATE demo/data/real_frame_data.json from the raw
+# EPFL-RLC / UR Fall datasets via demo/data/build_real_data.py. Not required
+# to run demo/run_demo.py itself (real_frame_data.json is already provided).
+# pillow>=10.0
+
+# Production edge/server stack (NOT required to run the demo; listed for
+# completeness and to mirror the architecture document)
+# ultralytics>=8.2          # YOLOv8n person detection (edge)
+# opencv-python>=4.9        # frame sampling, motion analysis, clip extraction
+# mediapipe>=0.10           # pose estimation fallback
+# torch>=2.2                # LSTM action classifier, RTMPose
+# fastapi>=0.110            # alert API + review dashboard backend
+# uvicorn>=0.29
+# confluent-kafka>=2.3      # event transport
+# redis>=5.0                # dedup keys, hot state, rate limits
+# psycopg2-binary>=2.9      # PostgreSQL alert/event store
+# boto3>=1.34               # S3-compatible evidence storage (MinIO on-prem)
+# prometheus-client>=0.20   # metrics

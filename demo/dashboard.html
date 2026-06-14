@@ -1,0 +1,92 @@
+<!doctype html><html><head><meta charset="utf-8">
+<title>SafeSight – Alert Review Queue</title><style>
+body{font-family:'Segoe UI',Arial,sans-serif;background:#f4f6f8;margin:0;color:#1a2733}
+header{background:#0d2137;color:#fff;padding:18px 28px}
+header h1{margin:0;font-size:20px} header p{margin:4px 0 0;color:#9fb3c8;font-size:13px}
+.wrap{max-width:1100px;margin:24px auto;padding:0 16px}
+h2{font-size:15px;color:#41566b;border-bottom:2px solid #d8e0e8;padding-bottom:6px}
+.card{background:#fff;border-radius:10px;border:1px solid #dde4ea;border-left:6px solid #999;
+ padding:16px 20px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
+.badge{padding:2px 10px;border-radius:12px;color:#fff;font-size:12px;font-weight:600;text-transform:uppercase}
+.meta{font-size:12.5px;color:#5b6f82} .desc{font-size:14px;margin:8px 0}
+.kv{font-size:12.5px;color:#34495e;background:#f0f4f8;border-radius:6px;padding:8px 12px;margin:6px 0}
+.path{font-size:12px;color:#7a8ca0} .conf{font-weight:700}
+.action{background:#e8f1fb;border-left:4px solid #1565c0;padding:8px 12px;font-size:13px;border-radius:4px;margin-top:8px}
+.none{background:#e8f5e9;border-left:6px solid #2e7d32;padding:14px 20px;border-radius:8px;font-size:14px}
+.btns{margin-top:10px}.btns span{display:inline-block;border:1px solid #b8c4d0;border-radius:6px;
+ padding:5px 14px;font-size:12.5px;margin-right:8px;color:#33475c;background:#fafcfe}
+footer{font-size:11.5px;color:#8aa;text-align:center;margin:30px 0}
+</style></head><body>
+<header><h1>SafeSight · Alert Review Queue</h1>
+<p>Site SYD-RC-01 · Riverside Residential Care · Reviewer: on-duty supervisor ·
+Queue sorted by severity, then time · Demo build (alert data REAL pipeline output,
+deep-analysis layer SIMULATED)</p></header>
+<div class="wrap"><h2>Scenario 1 – Normal Daytime Occupancy</h2><div class="none">No alert generated — ordinary activity recorded to occupancy analytics only (expected behaviour).</div><h2>Scenario 2 – Off-Hours Presence + Overcrowding</h2>
+<div class="card" style="border-left-color:#ef6c00">
+ <div class="row">
+  <span class="badge" style="background:#ef6c00">high</span>
+  <strong>Off Hours Presence</strong>
+  <span class="meta">ALR-12AF6BC5 · ROOM-204 · cams: CAM-204A, CAM-204B · merged from 2 cameras · 2026-06-12T02:15:05+10:00</span>
+  <span class="conf" style="margin-left:auto">confidence 0.93</span>
+ </div>
+ <div class="desc">1 person(s) detected in Resident Wing Corridor 2 during configured off-hours window (22:00–06:00)</div>
+ <div class="kv"><b>Trigger:</b> Rule engine (Layer 3): 1 person(s) detected in Resident Wing Corridor 2 during configured off-hours window (22:00–06:00)</div>
+ <div class="kv"><b>Evidence:</b> s3://safesight-evidence/CAM-204A/1781194505_rule.mp4 · keyframe s3://safesight-evidence/CAM-204A/1781194505.jpg</div>
+ <div class="kv"><b>Uncertainty:</b> Detection-count based; possible miscount under heavy occlusion. Verify on evidence frame.</div>
+ <div class="path">Analysis path: L2 person detection → L3 rule engine → L6 alert engine</div>
+ <div class="action"><b>Recommended action:</b> Verify identity on dashboard feed; dispatch staff if person is unexpected.</div>
+ <div class="btns"><span>✔ Acknowledge</span><span>👁 Open live feed</span>
+  <span>✗ Dismiss (false positive)</span><span>⤴ Escalate to supervisor</span></div>
+</div>
+<div class="card" style="border-left-color:#f9a825">
+ <div class="row">
+  <span class="badge" style="background:#f9a825">medium</span>
+  <strong>Overcrowding</strong>
+  <span class="meta">ALR-3B797118 · ROOM-102 · cams: CAM-102, CAM-102B · merged from 2 cameras · 2026-06-12T15:00:10+10:00</span>
+  <span class="conf" style="margin-left:auto">confidence 0.93</span>
+ </div>
+ <div class="desc">Occupancy 4 exceeds configured limit 3 for Activity Room B (sustained &gt; 10s)</div>
+ <div class="kv"><b>Trigger:</b> Rule engine (Layer 3): Occupancy 4 exceeds configured limit 3 for Activity Room B (sustained &gt; 10s)</div>
+ <div class="kv"><b>Evidence:</b> s3://safesight-evidence/CAM-102/1781240410_rule.mp4 · keyframe s3://safesight-evidence/CAM-102/1781240410.jpg</div>
+ <div class="kv"><b>Uncertainty:</b> Detection-count based; possible miscount under heavy occlusion. Verify on evidence frame.</div>
+ <div class="path">Analysis path: L2 person detection → L3 rule engine → L6 alert engine</div>
+ <div class="action"><b>Recommended action:</b> Review room feed; redirect occupants per facility capacity policy.</div>
+ <div class="btns"><span>✔ Acknowledge</span><span>👁 Open live feed</span>
+  <span>✗ Dismiss (false positive)</span><span>⤴ Escalate to supervisor</span></div>
+</div><h2>Scenario 3 – Fall → Prolonged Stillness (safety event)</h2>
+<div class="card" style="border-left-color:#c62828">
+ <div class="row">
+  <span class="badge" style="background:#c62828">critical</span>
+  <strong>Fall</strong>
+  <span class="meta">ALR-110B8E17 · ROOM-310 · cams: CAM-310 · 2026-06-12T10:30:03.733300+10:00</span>
+  <span class="conf" style="margin-left:auto">confidence 0.86</span>
+ </div>
+ <div class="desc">A single person walks across the room, drops rapidly to the floor near the bed, and remains lying without movement. Consistent with an unassisted fall. No staff visible in frame.</div>
+ <div class="kv"><b>Trigger:</b> Edge heuristic (L4): Track 7: bbox aspect ratio flipped 0.84→1.80 with downward centroid velocity 198px/s (threshold 180px/s) → Deep analysis (L5): action=&#x27;fall&#x27; conf=0.87, combined=0.86</div>
+ <div class="kv"><b>Evidence:</b> s3://safesight-evidence/CAM-310/1781224203_pre10_post10.mp4 · keyframe s3://safesight-evidence/CAM-310/1781224203_pre10_post10_keyframe.jpg</div>
+ <div class="kv"><b>Uncertainty:</b> Deep-analysis outputs are SIMULATED in this demo. Production: pose+LSTM+Moondream2 VLM ensemble; occlusion and unusual furniture layouts are known failure modes.</div>
+ <div class="path">Analysis path: L2 person detection → L4 escalation heuristic → L5 pose+LSTM+trajectory (+Moondream2 VLM) → L6 alert engine</div>
+ <div class="action"><b>Recommended action:</b> Dispatch staff to room immediately; check resident; log incident per facility protocol.</div>
+ <div class="btns"><span>✔ Acknowledge</span><span>👁 Open live feed</span>
+  <span>✗ Dismiss (false positive)</span><span>⤴ Escalate to supervisor</span></div>
+</div>
+<div class="card" style="border-left-color:#ef6c00">
+ <div class="row">
+  <span class="badge" style="background:#ef6c00">high</span>
+  <strong>Prolonged Stillness</strong>
+  <span class="meta">ALR-1139783C · ROOM-310 · cams: CAM-310 · 2026-06-12T10:32:04.600000+10:00</span>
+  <span class="conf" style="margin-left:auto">confidence 0.83</span>
+ </div>
+ <div class="desc">The person remains motionless on the floor in the same position. Stillness follows a fall event in the same room within the merge window.</div>
+ <div class="kv"><b>Trigger:</b> Edge heuristic (L4): Person present with motion energy 0.008 &lt; 0.02 for 120s (threshold 120s) → Deep analysis (L5): action=&#x27;lying_still&#x27; conf=0.81, combined=0.83</div>
+ <div class="kv"><b>Evidence:</b> s3://safesight-evidence/CAM-310/1781224324_pre10_post10.mp4 · keyframe s3://safesight-evidence/CAM-310/1781224324_pre10_post10_keyframe.jpg</div>
+ <div class="kv"><b>Uncertainty:</b> Deep-analysis outputs are SIMULATED in this demo. Production: pose+LSTM+Moondream2 VLM ensemble; occlusion and unusual furniture layouts are known failure modes.</div>
+ <div class="path">Analysis path: L2 person detection → L4 escalation heuristic → L5 pose+LSTM+trajectory (+Moondream2 VLM) → L6 alert engine</div>
+ <div class="action"><b>Recommended action:</b> Dispatch staff to room immediately; verify responsiveness.</div>
+ <div class="btns"><span>✔ Acknowledge</span><span>👁 Open live feed</span>
+  <span>✗ Dismiss (false positive)</span><span>⤴ Escalate to supervisor</span></div>
+</div>
+<footer>SafeSight demo — dismiss/acknowledge actions feed the false-positive
+feedback loop (reviewer labels are training data for threshold tuning).</footer>
+</div></body></html>

@@ -1,0 +1,10562 @@
+[
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194500.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194500.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194500.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194500.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194501.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194501.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194501.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194501.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194502.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194502.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194502.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194502.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194503.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194503.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194503.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194503.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194504.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194504.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194504.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194504.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194505.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194505.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194505.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194505.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194506.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194506.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194506.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194506.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194507.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194507.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194507.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194507.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194508.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194508.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194508.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194508.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194509.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194509.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194509.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194509.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194510.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194510.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194510.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194510.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194511.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194511.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194511.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194511.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194512.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194512.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194512.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194512.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194513.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194513.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194513.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194513.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194514.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194514.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194514.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194514.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194515.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194515.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194515.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194515.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194516.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194516.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194516.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194516.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194517.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194517.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194517.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194517.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194518.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194518.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194518.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194518.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194519.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194519.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194519.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204A",
+  "room_id": "ROOM-204",
+  "ts": 1781194519.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     314,
+     94,
+     31,
+     71
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194500.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194500.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194501.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194501.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194501.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194501.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194502.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194502.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194502.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194502.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194503.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194503.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194503.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194503.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194504.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194504.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194504.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194504.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194505.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194505.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194505.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194505.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194506.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194506.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194506.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194506.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194507.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194507.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194507.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194507.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194508.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194508.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194508.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194508.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194509.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194509.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194509.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194509.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194510.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194510.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194510.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194510.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194511.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194511.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194511.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194511.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194512.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194512.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194512.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194512.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194513.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194513.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194513.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194513.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194514.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194514.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194514.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194514.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194515.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194515.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194515.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194515.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194516.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194516.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194516.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194516.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194517.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194517.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194517.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194517.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194518.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194518.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194518.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194518.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194519.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194519.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194519.5,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194519.75,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194520.0,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-204B",
+  "room_id": "ROOM-204",
+  "ts": 1781194520.25,
+  "detections": [
+   {
+    "track_id": 11,
+    "bbox": [
+     245,
+     47,
+     54,
+     153
+    ],
+    "confidence": 0.84
+   }
+  ],
+  "motion_energy": 0.06
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240400.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240400.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240400.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240400.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240401.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240401.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240401.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240401.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240402.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240402.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240402.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240402.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240403.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240403.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240403.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240403.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240404.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240404.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240404.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240404.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240405.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240405.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240405.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240405.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240406.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240406.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240406.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240406.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240407.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240407.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240407.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240407.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240408.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240408.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240408.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240408.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240409.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240409.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240409.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240409.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240410.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240410.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240410.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240410.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240411.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240411.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240411.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240411.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240412.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240412.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240412.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240412.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240413.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240413.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240413.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240413.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240414.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240414.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240414.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240414.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240415.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240415.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240415.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240415.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240416.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240416.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240416.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240416.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240417.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240417.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240417.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240417.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240418.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240418.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240418.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240418.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240419.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240419.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240419.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102",
+  "room_id": "ROOM-102",
+  "ts": 1781240419.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     364,
+     92,
+     44,
+     86
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     335,
+     93,
+     39,
+     87
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     318,
+     94,
+     29,
+     60
+    ],
+    "confidence": 0.86
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     281,
+     94,
+     31,
+     82
+    ],
+    "confidence": 0.86
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240400.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240400.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240400.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240400.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240401.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240401.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240401.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240401.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240402.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240402.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240402.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240402.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240403.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240403.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240403.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240403.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240404.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240404.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240404.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240404.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240405.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240405.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240405.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240405.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240406.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240406.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240406.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240406.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240407.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240407.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240407.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240407.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240408.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240408.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240408.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240408.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240409.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240409.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240409.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240409.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240410.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240410.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240410.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240410.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240411.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240411.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240411.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240411.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240412.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240412.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240412.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240412.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240413.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240413.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240413.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240413.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240414.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240414.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240414.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240414.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240415.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240415.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240415.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240415.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240416.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240416.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240416.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240416.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240417.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240417.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240417.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240417.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240418.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240418.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240418.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240418.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240419.0,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240419.25,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240419.5,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ },
+ {
+  "camera_id": "CAM-102B",
+  "room_id": "ROOM-102",
+  "ts": 1781240419.75,
+  "detections": [
+   {
+    "track_id": 41,
+    "bbox": [
+     123,
+     48,
+     60,
+     131
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 42,
+    "bbox": [
+     180,
+     47,
+     42,
+     116
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 43,
+    "bbox": [
+     287,
+     50,
+     132,
+     219
+    ],
+    "confidence": 0.85
+   },
+   {
+    "track_id": 44,
+    "bbox": [
+     260,
+     46,
+     44,
+     109
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "motion_energy": 0.14
+ }
+]
